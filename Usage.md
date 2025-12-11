@@ -1,4 +1,4 @@
-#Usage
+# Usage
 
 ## ajout d'une tache : 
    Tout d'abord on peut ajouter une tache avec la commande suivante:
