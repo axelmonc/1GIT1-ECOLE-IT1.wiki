@@ -1,4 +1,4 @@
-# Nom du Projet
+# TaskManager
 
 Bienvenue sur la documentation officielle de **TaskManager**.
 
