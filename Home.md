@@ -4,10 +4,9 @@ Bienvenue sur la documentation officielle de **TaskManager**.
 
 ## 📚 Documentation
 
-- [🚀 Getting Started](Getting-Started)
 - [⚙️ Installation](Installation)
-- [🔧 Configuration](Configuration)
-- [📖 API Reference](API-Reference)
+- [🔧 Usage](Usage)
+- [📖 API Reference](API)
 
 ## 🔗 Liens utiles
 
