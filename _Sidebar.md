@@ -1,19 +1,12 @@
 **📖 Documentation**
 
 * [Home](Home)
-* [Getting Started](Getting-Started)
 
-**⚙️ Configuration**
+**⚙️ Configuration/Usage**
 
 * [Installation](Installation)
-* [Configuration](Configuration)
+* [Usage](Usage)
 
 **📚 Référence**
 
-* [API Reference](API-Reference)
-* [FAQ](FAQ)
-
-**🤝 Communauté**
-
-* [Contributing](Contributing)
-* [Code of Conduct](Code-of-Conduct)
+* [API Reference](API)
